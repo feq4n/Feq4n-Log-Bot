@@ -1,0 +1,53 @@
+Feq4n-Log-Bot — Enhanced Attribution License
+SPDX-License-Identifier: Feq4n-Log-Bot-EAL
+Copyright © 2025 Feq4n
+
+Preamble:
+This license grants broad rights for the Feq4n-Log-Bot software while requiring
+clear and visible credit (“Enhanced Attribution”) to the original author in all uses,
+deployments, and derivative works. The intent is to ensure proper recognition of
+the original creator, especially in public-facing contexts.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated files (the “Software”), to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software,
+subject to the following conditions:
+
+1. Attribution Requirement
+   - All copies or substantial portions of the Software, whether modified or unmodified,
+     must include the attribution: “Created by Feq4n”.
+   - This attribution must appear in:
+        • Public deployments (e.g., bot descriptions, help commands, website footers)
+        • Documentation and README files
+        • Any promotional, marketing, or public-facing materials
+   - Where applicable, the attribution should include a clickable link to the
+     original repository or project page.
+
+2. Name Changes
+   - You may rename the Software for public deployment.
+   - If renamed, you must still clearly state: “Based on Feq4n-Log-Bot by Feq4n”
+     in documentation or public descriptions.
+
+3. Redistribution and Derivative Works
+   - You may redistribute the Software in source or compiled form, and/or create
+     derivative works, provided that:
+        • This license text is included in full
+        • The attribution statement is retained without modification
+        • Any modifications are clearly documented in the source code and/or README
+
+4. No Misrepresentation
+   - You may not falsely claim authorship of the original work.
+   - You may not imply endorsement by the original author without express written permission.
+
+5. Termination
+   - Any violation of these terms automatically terminates your rights under this license.
+     Rights may be reinstated upon correction of the violation and notification to the
+     original author.
+
+6. Disclaimer of Warranty
+   - THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+     INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+     PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+     HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION
+     OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+     SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

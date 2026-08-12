@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+config.json
+.env
+
+# Local databases
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+json.sqlite
+
+# Logs
+*.log
